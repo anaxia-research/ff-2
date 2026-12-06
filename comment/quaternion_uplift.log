@@ -1,0 +1,22 @@
+generic False [-6.0155-1.1295j  0.    +0.j     -0.    -0.j      0.    +0.j    ]
+diag True [0.+0.j 0.+0.j 0.+0.j 0.+0.j]
+scalar True [0.+0.j 0.+0.j 0.+0.j 0.+0.j]
+offdiag False [-2.0143-4.1917j  0.    +0.j      0.    +0.j      0.    +0.j    ]
+m4(1,v)=v True
+diag gives (tr/2) v True
+--- m5/m6 checks
+m5 offdiag antiHermitian True diag 1.271j 3.514j
+m5 offdiag antiHermitian True diag 4.278j 5.547j
+m5 offdiag antiHermitian True diag 0.838j 2.825j
+rank(M-2|t|^2 I)= 2
+rank(M6-2t^2 I)= 2
+m6 2-form stays True
+m6 2-form stays True
+L_i via derivations True
+L_j via derivations True
+L_k via derivations True
+R_i via derivations True
+m4(J(P*),J(P)) = [2.+0.j 0.+0.j 0.+0.j 0.+0.j] [2.+0.j 0.+0.j 0.+0.j 0.+0.j] [0.+0.j 0.+0.j 0.+0.j 0.+0.j]
+formula True True True
+lower-left of J_psiL = c1P*-c3 jP True  as printed c1P*-c3P: False
+J_psiR lower = c2P + c4 jP* True  printed c2P+c4P*: False
