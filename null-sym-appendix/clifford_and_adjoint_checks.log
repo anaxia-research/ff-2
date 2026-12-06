@@ -1,0 +1,5 @@
+so16 spinor casimir eig [30.]
+so16 Lambda2 casimir [28.]
+so16 vector [15.]
+octonion L_i Clifford True
+so9 under spin7 casimir multiplicities {np.float64(5.25): 8, np.float64(6.0): 7, np.float64(10.0): 21}
