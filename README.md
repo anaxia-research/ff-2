@@ -16,6 +16,7 @@ Programs that recheck the finite arithmetic in two papers by Deep Bhattacharjee.
 | `quaternion_uplift.py` | Furey's ideals transferred to C⊗J2(H): the formulas for m4, m5, m6, the counterexample m4(J(P*),J(P)) = 2, the corrected transfer by inner derivations |
 | `octonion_uplift.py` | Furey's ladder operators on C⊗O and their transfer to C⊗J2(O) by nested commutators, as 10×10 matrices |
 | `conway_monster.g` | GAP character tables: no class fusion from Co1 or 2.Co1 into the Monster, nor from Co1 into B, 2^24.Co1, 2^(1+24).Co1 |
+| `line_aII_jacobi.py` | The line built from O and H4(C): the Tits-form bracket satisfies Jacobi only when all three coefficients vanish (control: H3(C) gives (1/3,1,1)) |
 
 Run each script from its folder with `python3 <script>.py` (or `gap -q conway_monster.g`, with GAP 4.12 and the CTblLib package); it prints the output stored in the matching `.log`. In `null-sym-appendix/`, `clifford_and_adjoint_checks.py` compares Casimir eigenvalues for the Clifford-algebra and adjoint-module statements. Requires Python 3 with numpy, sympy and mpmath. `dixon_der_exact.py` and `leech_co0.py` take under a minute; the rest finish in seconds.
 
