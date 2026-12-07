@@ -1,0 +1,11 @@
+D_{e1,e2}(e3) = [0. 0. 0. 0. 0. 0. 2. 0.]   (expect 2 e6)
+witness 1, (alpha,beta,gamma)= (1, 0, 0)  e6-row: [ 24.  24. -24. -24.]  other rows zero: True
+witness 1, (alpha,beta,gamma)= (0, 1, 0)  e6-row: [0. 0. 0. 0.]  other rows zero: True
+witness 1, (alpha,beta,gamma)= (0, 0, 1)  e6-row: [0. 0. 0. 0.]  other rows zero: True
+witness 2, (alpha,beta,gamma)= (1, 0, 0)  e2-row: [[0.0, 0.0, 0.0, 0.0], [0.0, 8.0, 0.0, 0.0], [0.0, 0.0, -8.0, 0.0], [0.0, 0.0, 0.0, 0.0]]  other rows zero: True
+witness 2, (alpha,beta,gamma)= (0, 1, 0)  e2-row: [[2.0, 0.0, 0.0, 0.0], [0.0, -2.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0]]  other rows zero: True
+witness 2, (alpha,beta,gamma)= (0, 0, 1)  e2-row: [[-2.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 2.0, 0.0], [0.0, 0.0, 0.0, 0.0]]  other rows zero: True
+n=4: singular values in (alpha,beta,gamma^2,alpha*gamma,beta*gamma): [7.237e+03 3.119e+03 1.245e+03 1.861e-12 1.240e-12]
+  null vectors: [[-0.0, 0.0, 0.0, 0.999821, 0.018946], [-0.0, 0.0, 0.0, 0.018946, -0.999821]]
+n=3: singular values in (alpha,beta,gamma^2,alpha*gamma,beta*gamma): [4.163e+03 1.478e+03 1.188e-12 4.943e-13 3.840e-13]
+  null vectors: [[-0.001897, -0.005691, -0.005691, 0.999666, 0.024497], [0.002542, 0.007627, 0.007627, 0.024588, -0.999636], [-0.229394, -0.688181, -0.688181, -0.007994, -0.011282]]
